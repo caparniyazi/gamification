@@ -29,6 +29,12 @@ public interface ScoreRepository extends CrudRepository<ScoreCard, Long> {
      */
     List<ScoreCard> findByUserIdOrderByScoreTimestampDesc(final Long userId);
 
+    /**
+     * In JPQL, you can use the constructors available in your Java classes.
+     * Keep in mind that you have to use the fully qualified name of the class in JPQL.
+     *
+     * @return
+     */
     @Query("SELECT NEW microservices.book.gamification.game.domain.LeaderBoardRow(s.userId, SUM(s.score)) "
             + "FROM ScoreCard s "
             + "GROUP BY s.userId ORDER BY SUM(s.score) DESC")
