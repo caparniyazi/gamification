@@ -1,12 +1,12 @@
 package microservices.book.gamification.game.domain;
 
-import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
+import lombok.Value;
 import lombok.With;
 
 import java.util.List;
 
-@Valid  //  Generates an immutable class
+@Value  //  Generates an immutable class
 @AllArgsConstructor
 public class LeaderBoardRow {
     Long userId;
