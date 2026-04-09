@@ -23,7 +23,7 @@ public class ScoreCard {
     private Long attemptId;
 
     @EqualsAndHashCode.Exclude
-    private Long scoreTimeStamp;
+    private long scoreTimestamp;
     private int score;
 
     public ScoreCard(final Long userId, final Long attemptId) {
